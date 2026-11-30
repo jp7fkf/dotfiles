@@ -1,3 +1,4 @@
+tap "docker/tap"
 brew "arping"
 brew "bat"
 brew "bgpdump"
@@ -92,6 +93,7 @@ cask "obsidian"
 cask "openineditor-lite"
 cask "openinterminal-lite"
 cask "qlmarkdown"
+cask "docker/tap/sbx", trusted: true
 cask "slack"
 cask "sublime-text"
 cask "todoist-app"
