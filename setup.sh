@@ -52,5 +52,5 @@ mkdir -p $HOME/.terraform.d/plugin-cache
 
 echo $(tput setaf 2)["$0"] Deploy dotfiles complete! ✔︎$(tput sgr0)
 
-brew bundle upgrade --global --cleanup --force
+brew bundle upgrade --global --force
 brew cleanup --prune=all
