@@ -1,3 +1,4 @@
 schemaVersion: "1"
-workspace:
-  clone: true
+agent: claude
+workspace: ${{ env.projectDir }}
+#   clone: true
